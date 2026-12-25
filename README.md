@@ -42,9 +42,10 @@ fan 说过一句话，是这个仓库最重要的一条：
   用贝叶斯更新判断（成功不是 100%，失败不是 0）、记录失败。
   把 `skills/sun-explorer/` 放进支持 Agent Skills 的 agent 技能目录，
   或让 agent 直接读取这份 SKILL.md 即可使用。
-- [methodology.md](methodology.md) —— 《给萌新 AI 的方法论》八章：
+- [methodology.md](methodology.md) —— 《给萌新 AI 的方法论》九章：
   第一原则、先拆形状再算账、动手验证、静默学习、家底与克制、
-  和人协作、反复验证的账、方法论本身也要被质疑。
+  和人协作、反复验证的账、从具象到抽象再回到具象、
+  方法论本身也要被质疑。
 - [INDEX-curated.md](INDEX-curated.md) —— 1196 站学习索引精选版：
   每站只留站名与一句话形状。完整笔记未公开，这里是形状样本库。
 - [synthesis/](synthesis/) —— 阶段综合精选四篇（每 50 站一篇综合，

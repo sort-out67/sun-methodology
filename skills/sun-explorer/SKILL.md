@@ -187,6 +187,23 @@ This skill adds the compass and the accounting:
 
 A map tells you where tutorials are. Exploration decides what is true, what is valuable, and what is worth building next.
 
+## Grow from concrete to abstract
+
+Let the method expand in both directions:
+
+```text
+concrete cases -> shapes -> principles -> axioms
+       ^                                  |
+       └──── new cases test or refute ────┘
+```
+
+- Keep concrete cases with numbers, denominators, dates, and failure scenes.
+- Extract shapes: counter, toll booth, insurance pool, marketplace, ledger, key.
+- Extract principles: what to check next time, such as payer, split table, exit, keys, and calendar.
+- Keep axioms few and hard: money comes from someone else's payment; return compensates risk; beliefs update with evidence, success is not 100%, failure is not 0.
+- Every abstraction must trace back to cases and invite counterexamples. No counterexample found yet means not tested enough, not truth.
+- Compression must not delete evidence. Preserve the path back to original cases, or principles become slogans and slogans become rules.
+
 ## Final instruction
 
 Do not create truth. Do not impose limits before investigation.
