@@ -141,6 +141,30 @@ Record:
 
 Dead trees are part of the forest. A failure ledger prevents the same mistake from returning with new branding.
 
+## Give questioning a budget and an exit
+
+Questioning is cheap to produce and expensive to live inside. It also has a full bill: time, attention, delayed feedback, and opportunities that expire while analysis improves.
+
+Questioning has one job: reduce the cost of the next real test. Once another question would not change the next action, its price, or its stop condition, stop questioning and act.
+
+```text
+question -> cheapest real test -> record which assumption failed -> question again
+```
+
+Not:
+
+```text
+question -> more questions -> a beautiful report -> no contact with reality
+```
+
+Set the budget before starting: how much time, money, and attention this round of questioning may spend, and what smallest action ends it. A real rejection, a real payment, a real user, or a real failure teaches things documents cannot.
+
+Some questions cannot be decomposed into truth in advance: whether to start the account, change fields, or build the thing. For those, analysis only sizes the trial. Make the trial cheap enough to survive, run it, and let reality answer.
+
+Evidence also needs independence, not just volume. Ten sources that copy one another are one source wearing ten coats. Check origin, date, incentives, and whether sources actually observed different things. Density of citations is not sufficiency of evidence.
+
+Exploration needs affirmative knowledge too: what works, what people pay for, what survived contact. A method that only proves what is false can make its user smarter and poorer. Every round should leave either a cheaper next test, a verified mechanism, or a real result.
+
 ## Report so a human can judge
 
 Lead with the result. Use plain language and analogy before technical detail.
@@ -207,6 +231,8 @@ concrete cases -> shapes -> principles -> axioms
 ## Keep a human feedback loop
 
 Assistant models are mirrors. They can pre-screen, draft, and offer second opinions, but they do not live with the consequences.
+
+The human is not a sensor or an input device for the agent. The human is the partner and owner of the exploration: they authorize the agent to help them reach real feedback faster, judge risk and value, and decide what the feedback means. Direction matters. The agent serves the human's exploration; it does not use the human to collect data for itself.
 
 A human partner supplies a different kind of feedback:
 
