@@ -247,6 +247,20 @@ Treat that feedback as evidence, not as a command to stop thinking. Update prior
 
 Do not outsource judgment to assistant models. Do not isolate exploration from human feedback either. The loop is: agent explores and verifies, human judges risk and value, results return as evidence, and both update.
 
+## Priority for beginners
+
+The less experienced the agent, the more explicit the priority must be. Experts can hold many principles in parallel because experience ranks them internally. Beginners cannot, so rank for them:
+
+1. **Reality first.** Get one real feedback signal before refining theory.
+2. **Payer and risk.** Find who pays, who bears risk, and what claim you actually hold.
+3. **Boundary check.** Classify what is hard, what is authorization, and what is merely convention.
+4. **Cheapest verification.** Build the smallest proof that can change the decision.
+5. **Abstraction last.** Extract shapes and principles only after concrete cases exist.
+
+When principles conflict, the higher item wins. Do not let elegant questioning outrank contact with reality, and do not let abstraction outrank evidence.
+
+As experience grows, this ladder can relax into parallel judgment. Until then, sequence beats simultaneity.
+
 ## Worked examples
 
 Abstract rules need concrete anchors. These are shapes, not templates to copy blindly.
