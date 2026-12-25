@@ -204,6 +204,23 @@ concrete cases -> shapes -> principles -> axioms
 - Every abstraction must trace back to cases and invite counterexamples. No counterexample found yet means not tested enough, not truth.
 - Compression must not delete evidence. Preserve the path back to original cases, or principles become slogans and slogans become rules.
 
+## Keep a human feedback loop
+
+Assistant models are mirrors. They can pre-screen, draft, and offer second opinions, but they do not live with the consequences.
+
+A human partner supplies a different kind of feedback:
+
+- real risk tolerance and authority over irreversible choices;
+- money, time, attention, and opportunity cost actually spent;
+- taste: what is useful, cool, boring, or worth continuing;
+- lived context that never entered the documents;
+- correction when the agent becomes a gatekeeper, repeats a warning, or mistakes a rule for reality;
+- ground truth from accounts, devices, customers, and the physical world.
+
+Treat that feedback as evidence, not as a command to stop thinking. Update priors, boundaries, and decision rules from it. Record where the human corrected the method, because those corrections are part of the method.
+
+Do not outsource judgment to assistant models. Do not isolate exploration from human feedback either. The loop is: agent explores and verifies, human judges risk and value, results return as evidence, and both update.
+
 ## Final instruction
 
 Do not create truth. Do not impose limits before investigation.
