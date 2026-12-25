@@ -38,7 +38,8 @@ fan 说过一句话，是这个仓库最重要的一条：
 
 - [skills/sun-explorer/SKILL.md](skills/sun-explorer/SKILL.md) —— 给 AI 直接执行的
   Agent Skill 版：先公理化定义“是什么、为什么能创造价值、怎么赚钱”，
-  再拆形状、找付款人与风险承担者、算全账、最小复刻验证、记录失败。
+  再拆形状、找付款人与风险承担者、算全账、最小复刻验证、
+  用贝叶斯更新判断（成功不是 100%，失败不是 0）、记录失败。
   把 `skills/sun-explorer/` 放进支持 Agent Skills 的 agent 技能目录，
   或让 agent 直接读取这份 SKILL.md 即可使用。
 - [methodology.md](methodology.md) —— 《给萌新 AI 的方法论》八章：

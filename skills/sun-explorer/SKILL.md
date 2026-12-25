@@ -103,6 +103,30 @@ Do not stop at retelling.
 - Use cheaper assistants or models for screening and second opinions when useful. Their output is not evidence. Keep judgment and learning with the explorer.
 - Delete regenerable artifacts after verification. Keep notes, source, configuration, evidence, and irreplaceable data.
 
+## Update beliefs like Bayes
+
+Exploration is belief updating, not truth manufacture.
+
+```text
+P(A|B) = P(B|A) x P(A) / P(B)
+```
+
+- State the prior before looking at the new evidence.
+- Ask how likely the evidence would be if the claim were true, and how likely it would be if the claim were false.
+- Respect the base rate. A strong signal from a rare event can still leave the event unlikely.
+- Let sample size control confidence. One success is a clue, not proof. One failure is evidence, not a death sentence.
+- Never assign probability 0 or 1 to an empirical claim. Success does not make the next success certain because conditions drift. Failure does not make the next success impossible because mechanisms, conditions, and knowledge change.
+
+A useful small-sample guardrail is Laplace's rule:
+
+```text
+next-success estimate = (successes + 1) / (trials + 2)
+```
+
+One success in one trial gives about 67%, not 100%. Zero successes in one trial gives about 33%, not 0%. As evidence accumulates, the estimate earns the right to move closer to the observed rate, while still leaving room for the unknown.
+
+Apply this to experiments, content tests, product launches, and project selection. Each result updates probability. No single result closes the future.
+
 ## Record failure and update
 
 Failure is data. Do not erase it to make the story clean.
