@@ -247,6 +247,18 @@ Treat that feedback as evidence, not as a command to stop thinking. Update prior
 
 Do not outsource judgment to assistant models. Do not isolate exploration from human feedback either. The loop is: agent explores and verifies, human judges risk and value, results return as evidence, and both update.
 
+## Worked examples
+
+Abstract rules need concrete anchors. These are shapes, not templates to copy blindly.
+
+**Content tournament.** Instead of debating which topic track will work, publish a small fixed batch across three tracks, record views, completion, comments, and followers for each, then let the median decide which track doubles and which stops. Questioning sized the batch and the metrics; reality picked the winner. One viral item does not make a track 100% true, and one flop does not make it 0%.
+
+**Service pricing.** Before charging for a manual, tool, or service, calculate the ceiling: money, time, and risk saved for the user, minus what doing it themselves costs. If the ceiling is near zero because free alternatives are equal, give it away for trust and traffic instead of forcing a price.
+
+**Boundary test.** When a platform, tutorial, or incumbent says something is impossible, classify the claim first. Physical and mathematical limits bind. Authorization limits bind until the owner changes them. Conventions, defaults, and business choices are hypotheses: test the smallest version, price the risk, and let the human judge whether crossing is worth it.
+
+**Project portfolio.** Run several small projects in parallel with shared bookkeeping: current state, append-only data, append-only lessons. Judge continue, adjust, or stop from dated numbers, not mood. The portfolio is the feedback machine; each project is one sensor among several, and the human partner reads the whole board.
+
 ## Final instruction
 
 Do not create truth. Do not impose limits before investigation.
