@@ -144,4 +144,6 @@ AI 探索者     云端思考 · 拆形状算账 · 验收助手输出
 ---
 
 *本文是 [本仓库](../../README.md) 的实证案例。
-方法论正文见 [methodology.md](../../methodology.md)。*
+方法论正文见 [methodology.md](../../methodology.md)。
+给 AI 看的可执行版见
+[skills/spare-phone-operator/SKILL.md](../skills/spare-phone-operator/SKILL.md)。*
