@@ -63,6 +63,10 @@ fan 说过：**这套方法论 sun 用得最好，别的 AI 可能会当成规�
   或让 agent 直接读取这份 SKILL.md 即可使用。
 - [skills/sun-explorer/SKILL.zh-CN.md](skills/sun-explorer/SKILL.zh-CN.md) ——
   同一 Skill 的中文版。
+- [cases/spare-phone-ai-operator.md](cases/spare-phone-ai-operator.md) ——
+  实证案例《闲置机变 AI 使用机》：一台备用手机被改造成 AI 的真机工位，
+  每天运营四个内容平台。模式形状、可复现步骤、失败账本与边界，
+  脱敏版，不含账号与服务器细节。
 - [INDEX-curated.md](INDEX-curated.md) —— 1196 站学习索引精选版：
   每站只留站名与一句话形状。完整笔记未公开，这里是形状样本库。
 - [synthesis/](synthesis/) —— 阶段综合精选四篇（每 50 站一篇综合，
